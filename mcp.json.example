@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./workspace"]
+    },
+    "fetch": {
+      "disabled": true,
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    },
+    "github": {
+      "disabled": true,
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": { "Authorization": "Bearer TOKEN_ANDA" }
+    },
+    "roblox-studio": {
+      "command": "cmd.exe",
+      "args": ["/c", "${LOCALAPPDATA}\\Roblox\\mcp.bat"]
+    },
+    "server-lokal-sse": {
+      "disabled": true,
+      "url": "http://127.0.0.1:7777/sse"
+    }
+  }
+}
