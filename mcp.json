@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/ke/folder/proyek"]
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    },
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": { "Authorization": "freellmapi-0411e2542ce861ee521dae7bb1970e2ee8489fde7383acad" }
+    },
+    "roblox-studio": {
+      "command": "cmd.exe",
+      "args": ["/c", "${LOCALAPPDATA}\\Roblox\\mcp.bat"]
+    },
+    "server-lokal-sse": {
+      "url": "http://127.0.0.1:7777/sse"
+    }
+  }
+}
